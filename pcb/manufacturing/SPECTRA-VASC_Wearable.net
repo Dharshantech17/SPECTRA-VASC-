@@ -1,0 +1,62 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\dhars\\Documents\\Theme 8\\pcb\\schematics\\SPECTRA-VASC_Wearable.kicad_sch")
+		(date "2026-10-21T21:02:23")
+		(tool "Eeschema 10.0.3")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "SPECTRA-VASC: MULTI-MODAL DIAGNOSTIC WEARABLE SCHEMATIC")
+				(company "Team Techtonics")
+				(rev "Rev A")
+				(date "2026-10-20")
+				(source "SPECTRA-VASC_Wearable.kicad_sch")
+				(comment
+					(number "1")
+					(value "Designer: VK26-IITH-SC-0467")
+				)
+				(comment
+					(number "2")
+					(value "Vishwakarma Awards 2026-27 | Theme 8: Frontier Diagnostics")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components)
+	(groups)
+	(variants)
+	(libparts)
+	(libraries)
+	(nets)
+)

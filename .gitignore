@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C / C++ build artifacts
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+build/
+.pio/
+.vscode/
+.idea/
+
+# KiCad temporary & backup files
+*-bak
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.lck
+
+# Microsoft Office temporary lock files
+~$*
+*.tmp
+
+# Ignore root duplicate documents (organized under docs/)
+/*.docx
+/*.pptx
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db

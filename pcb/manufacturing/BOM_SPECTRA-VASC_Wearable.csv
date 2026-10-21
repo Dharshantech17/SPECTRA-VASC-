@@ -1,0 +1,14 @@
+Item,Designator,Quantity,Value,Footprint,Manufacturer Part Number (MPN),Description,Target Cost (INR)
+1,U1,1,ESP32-S3-WROOM-1,RF_Module:ESP32-S3-WROOM-1,ESP32-S3-WROOM-1-N8R8,Dual-Core 240MHz Xtensa LX7 MCU + 8MB Flash + 8MB PSRAM + BLE 5.2 / Wi-Fi,950
+2,U2,1,MAX30101,OptoDevice:MAX30101,MAX30101EFD+T,Quad-Wavelength Optical PPG & Pulse Oximetry Analog Front End (525/660/850/940nm),1400
+3,U3,1,AD8232,Package_DFN_QFN:LFCSP-20-1EP_4x4mm,AD8232ACPZ-WP,Single-Lead Ultra-Low Power Heart Rate / ECG Analog Front End with CMRR >100dB,900
+4,U4,1,AD5940,Package_DFN_QFN:LFCSP-56-1EP_7x7mm,AD5940BCPZ,High-Precision Bio-Impedance & Electrochemical Impedance Spectroscopy AFE (50kHz),900
+5,U5,1,MPU-6050,Package_DFN_QFN:QFN-24_4x4mm,MPU-6050,6-Axis Low-Power IMU (3-Axis Accel + 3-Axis Gyro) for TinyML Signal Quality Index,350
+6,U6,1,APS6404L,Package_SO:SOIC-8_3.9x4.9mm,APS6404L-3SQR-SN,External 64Mbit High-Speed QSPI PSRAM for TinyML Ring Buffer,180
+7,U7,1,TP4056,Package_SO:SOIC-8-1EP_3.9x4.9mm,TP4056-42-ESOP8,1A Standalone Linear Li-Ion Battery Charger with Thermal Protection,45
+8,U8,1,RT9013,Package_TO_SOT_SMD:SOT-23-5,RT9013-33GB,500mA Ultra-Low Dropout 3.3V Low-Noise CMOS Voltage Regulator,35
+9,J1,1,USB-C,Connector_USB:USB_C_Receptacle,TYPE-C-31-M-12,16-Pin Receptacle SMT with CC1/CC2 5.1k Pulldowns,60
+10,BT1,1,3.7V 450mAh Li-Po,Connector_JST:JST_ACH_BM02B-ACHSS-GAN,LP402535-450mAh,Rechargeable Lithium Polymer Battery Pack with Integrated PCM Protection,380
+11,C1..C10,10,0.1uF / 10uF,Resistor_SMD:R_0402_1005Metric,CL05B104KO5NNNC,Multilayer Ceramic Capacitors (Decoupling & LDO Output),40
+12,R1..R8,8,10k / 30k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Precision SMD Thick Film Resistors (I2C Pull-ups & Gain),25
+TOTAL,All Components,28,SPECTRA-VASC System,Rigid-Flex 4-Layer SMD,Integrated Wearable PCBA,Complete Hardware Subsystem,₹4885

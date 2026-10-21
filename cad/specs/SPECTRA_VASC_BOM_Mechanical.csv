@@ -1,0 +1,10 @@
+Item,Component,Part Number,Material,Quantity,Unit Cost (INR),Supplier / Process
+1,Top Enclosure Shell,SV-MECH-01,AL6061-T6 Matte Anodized Aluminum,1,380,5-Axis CNC Milling
+2,Bottom Transducer Housing,SV-MECH-02,Biocompatible Polycarbonate (Makrolon 2858),1,260,Injection Tooling / Precision EDM
+3,Dry ECG Contact Electrodes,SV-MECH-03,Medical Grade 316L Stainless Steel,2,180,Precision Stamping & Electropolishing
+4,Optical PPG Sensor Window,SV-MECH-04,AR-Coated Sapphire Quartz Crystal,1,120,CNC Optical Dicing
+5,Ergonomic Wrist Strap (22mm),SV-MECH-05,Medical Silicone Shore 50A + Quick-Release,1,140,Liquid Silicone Injection Overmolding
+6,Finger Ring Sensor Probe Shell,SV-MECH-06,Medical Silicone + Polyimide Flex Insert,1,160,Micro-Overmolding
+7,Ingress Sealing Gasket Kit,SV-MECH-07,Custom Molded Fluorosilicone O-Rings,1,50,Die-Cut Elastomer Gasket
+8,Enclosure Fasteners,SV-MECH-08,M1.4 x 4.0mm Torx SS304 Screws,4,20,Standard Hardware
+TOTAL,Complete Mechanical System,SV-MECH-ASSY,Mixed Medical Grade Assembly,1,1310,Integrated Wearable Enclosure

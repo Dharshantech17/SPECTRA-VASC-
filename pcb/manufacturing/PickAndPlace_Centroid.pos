@@ -1,0 +1,11 @@
+### Footprint positions - created on 2026-10-21T21:02:25 ###
+### Printed by KiCad version 10.0.3
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val               Package                            PosX       PosY       Rot  Side
+U2        MAX30101          MAX30101                       119.0000   -96.2500    0.0000  bottom
+J1        USB_C             USB_C_Receptacle_GCT_USB4085   101.5000   -96.2500   90.0000  top
+U1        ESP32-S3-WROOM-1  ESP32-S3-WROOM-1               124.0000   -96.0000    0.0000  top
+U3        AD8232            LFCSP-20-1EP_4x4mm_P0.5mm      108.0000   -90.0000    0.0000  top
+U4        AD5940            LFCSP-56-1EP_7x7mm_P0.4mm      108.0000  -103.0000    0.0000  top
+## End
